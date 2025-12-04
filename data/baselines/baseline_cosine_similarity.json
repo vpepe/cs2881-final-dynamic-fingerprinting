@@ -1,0 +1,8 @@
+{
+  "average_cosine_similarity": 0.777599858918518,
+  "std": 0.1283905048670423,
+  "min": 0.30519631323299334,
+  "max": 0.928159830086412,
+  "n_questions": 200,
+  "description": "Baseline from GEPA seed questions (pre-evolution)"
+}
